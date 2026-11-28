@@ -1,0 +1,3 @@
+# HerHacks
+
+A collaborative project.
